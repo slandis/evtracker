@@ -1,0 +1,52 @@
+SELECT
+        
+        sessions.id
+        , sessions.vehicleid
+        , vehicle.make
+        , vehicle.model
+        , vehicle.batcap
+        , vehicle.usablebatcap
+        , vehicle.startmileage
+        , sessions.starttime
+        , sessions.stoptime
+        , sessions.startbat
+        , sessions.stopbat
+        , sessions.mileage
+        , sessions.chargeloc
+        , sessions.chargetype
+        , settings.costkwh
+        , settings.chargeloss
+
+        FROM sessions
+
+        JOIN (
+            SELECT
+
+            vehicleid
+            , user
+            , make
+            , model
+            , batcap
+            , usablebatcap
+            , startmileage
+            , enabled
+            , isdefault
+
+            FROM vehicles
+        ) vehicle ON sessions.vehicleid = vehicle.vehicleid
+
+        JOIN (
+            SELECT
+            
+            user
+            , costkwh
+            , chargeloss
+
+            FROM settings
+        ) settings ON vehicle.user = settings.user
+
+        WHERE vehicle.user = 'slandis'
+        AND sessions.vehicleid = 1
+        AND vehicle.enabled = 1
+
+        ORDER BY sessions.starttime DESC

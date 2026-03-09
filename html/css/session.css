@@ -1,0 +1,172 @@
+body {
+            background-color: #212529;
+            color: #e9ecef;
+        }
+        .grid-container {
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #343a40;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+        .grid-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+        .grid-header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        table {
+            background-color: #2d3139;
+            border-collapse: collapse;
+        }
+        thead {
+            background-color: #495057;
+        }
+        th {
+            color: #e9ecef;
+            padding: 15px;
+            font-weight: 600;
+            border-bottom: 2px solid #6c757d;
+            text-align: left;
+        }
+        td {
+            color: #e9ecef;
+            padding: 12px 15px;
+            border-bottom: 1px solid #6c757d;
+        }
+        tbody tr:nth-child(odd) {
+            background-color: #2d3139;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #3d4450;
+        }
+        tbody tr:hover {
+            background-color: #495057;
+        }
+        .editable-cell {
+            cursor: pointer;
+            position: relative;
+            user-select: none;
+        }
+        .editable-cell:hover {
+            background-color: #495057;
+            transition: background-color 0.2s;
+        }
+        .editable-cell.editing {
+            padding: 0;
+        }
+        .editable-cell input {
+            width: 100%;
+            background-color: #495057;
+            color: #e9ecef;
+            border: 1px solid #80bdff;
+            padding: 11px 15px;
+            font-size: 14px;
+            margin: 0;
+        }
+        .editable-cell input:focus {
+            outline: none;
+            box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+        }
+        .editable-cell select {
+            width: 100%;
+            background-color: #495057;
+            color: #e9ecef;
+            border: 1px solid #80bdff;
+            padding: 11px 15px;
+            font-size: 14px;
+            margin: 0;
+        }
+        .editable-cell select:focus {
+            outline: none;
+            box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+        }
+        .btn-save {
+            background-color: #28a745;
+            border-color: #28a745;
+            color: white;
+            font-weight: 500;
+            padding: 10px 30px;
+        }
+        .btn-save:hover {
+            background-color: #218838;
+            border-color: #218838;
+        }
+        .btn-save:disabled {
+            background-color: #6c757d;
+            border-color: #6c757d;
+        }
+        .hint-text {
+            color: #adb5bd;
+            font-size: 13px;
+            margin-top: 15px;
+            font-style: italic;
+        }
+        .calculated-cell {
+            background-color: #454d56;
+            color: #a8b0ba;
+            cursor: not-allowed;
+        }
+        .delete-btn {
+            background-color: #dc3545;
+            border: none;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            transition: background-color 0.2s;
+        }
+        .delete-btn:hover {
+            background-color: #c82333;
+        }
+        .btn-add-row {
+            background-color: #007bff;
+            border-color: #007bff;
+            color: white;
+            font-weight: 500;
+            padding: 10px 20px;
+            margin-left: 10px;
+        }
+        .btn-add-row:hover {
+            background-color: #0056b3;
+            border-color: #0056b3;
+        }
+        .vehicle-selector {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #2d3139;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .vehicle-selector label {
+            color: #e9ecef;
+            font-weight: 500;
+            margin: 0;
+        }
+        .vehicle-selector select {
+            background-color: #495057;
+            color: #e9ecef;
+            border: 1px solid #6c757d;
+            padding: 8px 12px;
+            border-radius: 4px;
+            min-width: 300px;
+        }
+        .vehicle-selector select:focus {
+            outline: none;
+            box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+        }
+        .vehicle-info {
+            color: #adb5bd;
+            font-size: 14px;
+        }
+        .hidden-field {
+            display: none;
+        }
